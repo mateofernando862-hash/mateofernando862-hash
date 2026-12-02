@@ -1,7 +1,7 @@
 # 💫About Me :
 🗣️HI!!, I'm Mateo from Colombia.
 
-🧑‍🎓4to semester System Engineering student at Universidad de la costa.
+🧑‍🎓5to semester System Engineering student at Universidad de la costa.
 
 🛹I love the Skateboarding, Dylan Rieder for ever. 
 
